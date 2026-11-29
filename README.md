@@ -1,8 +1,18 @@
-# React + Vite
+# Quiz App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React quiz with separate views for starting a game, answering questions and seeing the score.
 
-Currently, two official plugins are available:
+## Explore the source
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- [Question bank](src/Components/Questions.jsx)
+- [Quiz interaction](src/Templates/Gaming.jsx)
+- [Score screen](src/Templates/Score.jsx)
+
+## Run locally
+
+Install dependencies and start the development server from the repository root.
+
+```sh
+npm install
+npm run dev
+```
